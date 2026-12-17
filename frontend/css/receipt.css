@@ -1,0 +1,31 @@
+.receipt-backdrop{position:fixed;inset:0;background:rgba(12,18,16,.6);backdrop-filter:blur(3px);z-index:160;display:grid;place-items:center;padding:18px;overflow:auto}
+.receipt-shell{display:grid;gap:14px;justify-items:center;max-height:calc(100vh - 36px);overflow:auto;padding:4px}
+.receipt-actions{display:flex;gap:10px;flex-wrap:wrap;justify-content:center}
+.receipt{width:340px;max-width:calc(100vw - 36px);background:#fff;color:#111;padding:26px 24px 20px;font-family:var(--mono);font-size:12.5px;line-height:1.55;box-shadow:var(--shadow-lg);position:relative}
+.receipt::before,.receipt::after{content:"";position:absolute;left:0;right:0;height:8px;background:linear-gradient(-45deg,transparent 6px,#fff 0),linear-gradient(45deg,transparent 6px,#fff 0);background-size:12px 12px}
+.receipt::before{top:-7px;transform:rotate(180deg)}
+.receipt::after{bottom:-7px}
+.receipt .r-shop{text-align:center}
+.receipt .r-shop h2{font-family:var(--font);font-size:19px;font-weight:800;letter-spacing:-.01em}
+.receipt .r-shop p{color:#555;font-size:11.5px}
+.receipt .r-rule{border-top:1px dashed #999;margin:12px 0}
+.receipt .r-meta{display:grid;gap:2px;font-size:11.5px}
+.receipt .r-meta div,.receipt .r-total div{display:flex;justify-content:space-between;gap:14px}
+.receipt table{width:100%;border-collapse:collapse;font-size:12px}
+.receipt th{text-align:left;border-bottom:1px dashed #999;padding:4px 0;font-size:11px;text-transform:uppercase}
+.receipt td{padding:5px 0;vertical-align:top}
+.receipt .r-total{display:grid;gap:2px}
+.receipt .r-grand{font-size:15px;font-weight:700;border-top:1px solid #111;border-bottom:1px solid #111;padding:7px 0;margin:6px 0}
+.receipt .r-thanks{text-align:center;color:#444;font-size:11.5px}
+.receipt .r-barcode{height:44px;margin:12px 18px 4px;background:repeating-linear-gradient(90deg,#111 0 2px,transparent 2px 5px,#111 5px 6px,transparent 6px 10px,#111 10px 13px,transparent 13px 16px)}
+.receipt .r-code{text-align:center;letter-spacing:.28em;font-size:11px}
+@media print{
+  body *{visibility:hidden}
+  #receiptRoot,#receiptRoot *{visibility:visible}
+  #receiptRoot{position:absolute;inset:0}
+  .receipt-backdrop{position:static;background:none;padding:0;display:block}
+  .receipt-shell{max-height:none;overflow:visible}
+  .receipt-actions{display:none!important}
+  .receipt{box-shadow:none;width:80mm;margin:0 auto}
+  .receipt::before,.receipt::after{display:none}
+}

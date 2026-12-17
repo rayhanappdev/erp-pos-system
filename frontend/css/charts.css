@@ -1,0 +1,10 @@
+.chart-box{position:relative;width:100%}
+.chart-box canvas{width:100%;display:block}
+.chart-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-top:12px}
+.chart-legend span{display:inline-flex;align-items:center;gap:6px}
+.chart-legend i{width:10px;height:10px;border-radius:3px;display:inline-block}
+.donut-wrap{display:grid;grid-template-columns:190px 1fr;gap:8px;align-items:center}
+.donut-legend{display:grid;gap:9px;font-size:13px}
+.donut-legend div{display:flex;align-items:center;gap:9px}
+.donut-legend i{width:11px;height:11px;border-radius:3.5px;flex:0 0 11px}
+.donut-legend b{margin-left:auto;font-variant-numeric:tabular-nums}
