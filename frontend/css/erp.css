@@ -1,0 +1,25 @@
+.sidebar{position:sticky;top:var(--topbar-h);height:calc(100vh - var(--topbar-h));background:var(--dark);color:#c9d6d0;display:flex;flex-direction:column;padding:20px 14px;overflow-y:auto}
+.sidebar .side-label{font-size:10.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#5f7269;padding:14px 12px 7px}
+.side-link{display:flex;align-items:center;gap:11px;width:100%;text-align:left;background:transparent;border:0;color:#c9d6d0;padding:10.5px 12px;border-radius:10px;font-size:14px;font-weight:500;transition:.15s;margin-bottom:2px}
+.side-link svg{flex:0 0 18px;opacity:.75}
+.side-link:hover{background:var(--dark-2);color:#fff}
+.side-link.active{background:var(--accent);color:#fff;font-weight:600;box-shadow:0 8px 20px rgba(5,150,105,.35)}
+.side-link.active svg{opacity:1}
+.sidebar-foot{margin-top:auto;padding:16px 12px 4px;border-top:1px solid var(--dark-line);font-size:12px;color:#71837b;line-height:1.6}
+.sidebar-foot strong{color:#e6efeb;display:block;font-size:13px}
+.list-rows{display:grid}
+.list-row{display:flex;align-items:center;gap:13px;padding:12px 20px;border-bottom:1px solid var(--line)}
+.list-row:last-child{border-bottom:0}
+.list-row .thumb{width:44px;height:44px;border-radius:10px;object-fit:cover;background:var(--surface-2);flex:0 0 44px}
+.rank{width:28px;height:28px;border-radius:9px;background:var(--surface-2);display:grid;place-items:center;font-weight:800;font-size:12.5px;color:var(--ink-2);flex:0 0 28px}
+.rank.top{background:var(--accent-soft);color:var(--accent-dark)}
+.progress{height:7px;background:var(--surface-2);border-radius:99px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--accent);border-radius:99px}
+.invoice-lines{width:100%;border-collapse:collapse;font-size:13.5px}
+.invoice-lines th{text-align:left;color:var(--muted);font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;padding:8px 6px;border-bottom:1px solid var(--line)}
+.invoice-lines td{padding:9px 6px;border-bottom:1px dashed var(--line)}
+.kv{display:grid;gap:7px;font-size:13.5px}
+.kv div{display:flex;justify-content:space-between;gap:16px}
+.kv span{color:var(--muted)} .kv b{font-weight:600;text-align:right}
+.settings-wrap{max-width:720px}
+.po-item-row{display:grid;grid-template-columns:minmax(0,1fr) 90px 120px 36px;gap:9px;align-items:end;margin-bottom:10px}

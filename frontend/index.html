@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ERP POS System — Point of Sale & Business Console</title>
+<meta name="description" content="Modern ERP and point-of-sale system for retail businesses in Bangladesh.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/pos.css">
+<link rel="stylesheet" href="css/erp.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/tables.css">
+<link rel="stylesheet" href="css/charts.css">
+<link rel="stylesheet" href="css/receipt.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<header id="topbar" class="topbar hidden">
+  <div class="topbar-brand">
+    <div class="brand-mark" aria-hidden="true">E</div>
+    <div class="brand-text">
+      <strong id="brandName">ERP POS</strong>
+      <span id="brandSub">Retail Suite</span>
+    </div>
+  </div>
+  <nav class="mode-toggle" aria-label="Mode">
+    <button id="togglePos" class="mode-btn" type="button">POS Counter</button>
+    <button id="toggleErp" class="mode-btn" type="button">ERP Console</button>
+  </nav>
+  <div class="topbar-user">
+    <div class="user-meta"><strong id="userName">—</strong><span id="userRole">—</span></div>
+    <div class="avatar" id="userAvatar">U</div>
+    <button id="logoutBtn" class="btn btn-ghost btn-sm" type="button">Logout</button>
+  </div>
+</header>
+
+<main id="app">
+  <section id="loginView" class="view"></section>
+  <section id="posView" class="view hidden"></section>
+  <section id="erpView" class="view hidden">
+    <aside id="erpSidebar"></aside>
+    <div class="erp-main">
+      <div id="erpContent"></div>
+      <footer class="erp-footer">ERP POS System · Demo data — figures shown are sample data for demonstration.</footer>
+    </div>
+  </section>
+</main>
+
+<div id="toastRoot" class="toast-root" aria-live="polite"></div>
+<div id="modalRoot"></div>
+<div id="receiptRoot"></div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

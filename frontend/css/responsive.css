@@ -1,0 +1,38 @@
+@media(max-width:1180px){
+  .grid-4{grid-template-columns:repeat(2,1fr)}
+  .pos-layout{grid-template-columns:minmax(0,1fr) 348px}
+}
+@media(max-width:960px){
+  .login-wrap{grid-template-columns:1fr}
+  .login-hero{padding:36px 28px}
+  .login-points{display:none}
+  #erpSidebar{width:70px;flex-basis:70px}
+  .sidebar{padding:16px 9px}
+  .side-link{justify-content:center;padding:12px 6px}
+  .side-link span,.sidebar .side-label,.sidebar-foot{display:none}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  #erpContent{padding:20px 16px 6px}
+  .donut-wrap{grid-template-columns:1fr;justify-items:center}
+  .donut-legend{width:100%}
+}
+@media(max-width:820px){
+  .pos-layout{grid-template-columns:1fr;height:auto}
+  .pos-left{overflow:visible;padding:16px}
+  .cart-panel{border-left:0;border-top:1px solid var(--line)}
+  .cart-items{max-height:340px}
+  .product-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}
+  .user-meta{display:none}
+  .brand-text span{display:none}
+  .mode-btn{padding:8px 13px}
+  .topbar{padding:0 12px;gap:8px}
+}
+@media(max-width:560px){
+  .grid-4{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .form-grid .span-2{grid-column:span 1}
+  .cart-row{grid-template-columns:1fr}
+  .po-item-row{grid-template-columns:1fr 76px 100px 34px}
+  h1{font-size:21px}
+  .stat-card .stat-value{font-size:23px}
+  #logoutBtn{display:none}
+}
