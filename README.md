@@ -1,5 +1,11 @@
 # ERP + POS System
 
+[![Node.js](https://img.shields.io/badge/Node.js-%E2%89%A518-339933?logo=node.js&logoColor=white)](https://nodejs.org)
+[![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)](#tech-stack)
+[![Tests](https://img.shields.io/badge/tests-20%20passing-brightgreen)](#run-tests)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-blue.svg)](CONTRIBUTING.md)
+
 A full-stack **ERP and Point of Sale (POS)** system for Bangladeshi retail shops — inventory, sales billing with VAT, customer dues (বাকি), suppliers, purchases, expenses, dashboard analytics and profit reports, all in Bangladeshi Taka (BDT).
 
 The backend is **zero-dependency Node.js** (only built-in modules: `http`, `crypto`, `fs`), organised in a clean layered architecture. The frontend is vanilla HTML/CSS/JavaScript served by the same server — no build step, no `npm install` needed.
@@ -146,6 +152,13 @@ Response includes `invoiceNo`, `subtotal`, `vat`, `total`, `change` and `due`. I
 - **Backend:** Node.js ≥ 18, zero dependencies — built-in `http` server, `crypto.scrypt` password hashing, HMAC-SHA256 tokens, in-memory seeded store
 - **Frontend:** Vanilla HTML/CSS/JavaScript, served as static files by the backend
 - **Tests:** Built-in `node:test` runner with real HTTP calls against an ephemeral port
+
+## Contributing
+
+Contributions are welcome! Please read [CONTRIBUTING.md](CONTRIBUTING.md) for the
+project structure, commit conventions and pull-request checklist. In short:
+fork, branch from `main`, keep the backend layering intact, and make sure
+`npm test` passes before opening your PR.
 
 ## Author
 
