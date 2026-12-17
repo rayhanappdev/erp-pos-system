@@ -1,0 +1,23 @@
+{
+  "name": "erp-pos-system",
+  "version": "1.0.0",
+  "description": "Full-stack ERP + Point of Sale system for Bangladeshi retail shops — zero-dependency Node.js backend with a vanilla JS frontend.",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node backend/src/server.js",
+    "test": "node --test \"backend/tests/*.test.js\""
+  },
+  "keywords": [
+    "erp",
+    "pos",
+    "point-of-sale",
+    "inventory",
+    "bangladesh",
+    "nodejs"
+  ],
+  "author": "Md Rabbi Rayhan",
+  "license": "MIT"
+}
